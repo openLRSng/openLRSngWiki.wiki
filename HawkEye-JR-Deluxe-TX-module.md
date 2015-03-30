@@ -1,0 +1,10 @@
+# Internal jumper settings
+![JRDTX](https://raw.githubusercontent.com/openLRSng/openlrsng.github.com/master/images/Hawkeye_JRDTX.jpg)
+## Invert TX:ON|OFF (Default ON)
+This controls if the serial TX line is inverted or not. Should be set to "ON" for Frsky Taranis to allow telemetry operation. May need to be set depending on Telemetry mods on your TX unit.
+
+## INVERT RX:ON|OFF (Default ON)
+This controls if the serial RX line is inverted. May need to be set depending on Telemetry mods on your TX unit.
+
+## PPM Type:PPM|SERIAL (Default PPM)
+This controls where the 'pin 1' from the TX is connected to. For transmitters outputting PPM set to PPM. For SUMD/SBUS/Spektrum serial formats set to SERIAL, notably INVERT RX should be set too (SBUS:ON, SUMD/Spektrum OFF).
