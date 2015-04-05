@@ -26,17 +26,17 @@ Receivers
 
 DTF UHF 4-channel
 -----------------
-![4ch](http://openlrsng.github.io/images/4ch.png)
+![4ch](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/4ch.png)
 
 Version 2 and newer RXs also have the RSSI filter onboard, to filter High-Frequency RSSI into 0-3.3V RSSI. Enable the filter by soldering these two pads together:
 
-![solder jumper](http://openlrsng.github.io/images/jumper.png)
+![solder jumper](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/jumper.png)
 
 Hawkeye / Hobbyking / Flytron 9-channel
 -----------------------------
-![Hawkeye RX](http://openlrsng.github.io/images/Hawkeye9ch.png)
+![Hawkeye RX](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/Hawkeye9ch.png)
 
-![HK rx](http://openlrsng.github.io/images/hk.png)
+![HK rx](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/hk.png)
 
 Note on Hawkeye 6ch/9ch ICSP pins
 ---------------------------------
