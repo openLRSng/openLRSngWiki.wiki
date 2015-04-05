@@ -1,5 +1,5 @@
 # Internal jumper settings
-![JRDTX](https://raw.githubusercontent.com/openLRSng/openlrsng.github.com/master/images/Hawkeye_JRDTX.jpg)
+![JRDTX](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/Hawkeye_JRDTX.jpg)
 ## Invert TX:ON|OFF (Default ON)
 This controls if the serial TX line is inverted or not. Should be set to "ON" for Frsky Taranis to allow telemetry operation. May need to be set depending on Telemetry mods on your TX unit.
 
