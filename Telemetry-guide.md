@@ -1,7 +1,11 @@
 This page is incomplete (obviously)
 
-# Note on asymmetric linkpower (1W TX vs 100mW RX)
+# Notes
+## Asymmetric linkpower (1W TX vs 100mW RX)
 When 1W TX module is used with 100mW RXs the range for telemetry is limited by the 100mW power of the RX. As TX side has more power (5 - 10 times) there is fairly large window where control is not affected while telemetry is totally lost.
+
+## Serial protocols using the same serial port
+When SBUS, Spektrum or SUMD is assigned as a pin output, the serial port (RX pinout) used for receiving telemetry data will be set to the baudrate of the serial protocol that is used. For Spektrum and SUMD this is 115200 baud and for SBUS this is 100000 baud. This effectively means that the FrSky D and Smartport telemetry data will not be received as the baud rate is different, 9600 and 57600 respectively.
 
 # Telemetry modes
 
