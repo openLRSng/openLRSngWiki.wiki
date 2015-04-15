@@ -1,3 +1,9 @@
+# Hardware 
+
+They JR module can be fit in the back of a JR compatible radio like the Taranis.
+Currently only the PPM mode can be used to communicate between radio and module.
+It is possible to have PPM setup on your TX unit and output a serial format (SBUS/Spektrum/SUMD) on the RX unit.
+
 # Internal jumper settings
 ![JRDTX](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/Hawkeye_JRDTX.jpg)
 ## Invert TX:ON|OFF (Default ON)
