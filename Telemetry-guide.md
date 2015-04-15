@@ -16,7 +16,10 @@ In this mode openLRSng emulates the behaviour of FrSky two way system (DxR-x). I
 
 # Connections
 
-Simple one transistor inverter, can be used for converttingfrsky&smartport signals between
+New JR modules like  [HawkEye Deluxe TX](https://github.com/openLRSng/openLRSngWiki/wiki/HawkEye-JR-Deluxe-TX-module) have a build in inverter both on RX and TX which can be set by jumpers on the board.
+They do not require any hardware extension or modifiction.
+  
+For other hardware a simple one transistor inverter can be used for converting FrSky & SmartPort signals between:
 * hub/hubless sensors to openLRS RX
 * openLRS TX to FLD02
 * openLRS TX & Taranis
