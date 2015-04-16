@@ -18,6 +18,9 @@ This mode is compatible with FrSky Taranis, currently it only supports RSSI and 
 ## FrSky
 In this mode openLRSng emulates the behaviour of FrSky two way system (DxR-x). It should be noted that FrSky uses inverted serial levels and thus invertters may be needed to convert the serial signal.
 
+## Mavlink
+Development work on Mavlink telementry has been made availible in the [gitsly branch](https://github.com/openLRSng/openLRSng/tree/gitsly). The code is currently being reviewed for merger into the main branch.
+
 # Connections
 
 New JR modules like  [HawkEye Deluxe TX](https://github.com/openLRSng/openLRSngWiki/wiki/HawkEye-JR-Deluxe-TX-module) have a build in inverter both on RX and TX which can be set by jumpers on the board.
