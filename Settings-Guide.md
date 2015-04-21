@@ -88,7 +88,7 @@ An 8kHz PWM signal is available on one pin. It is varied between 0-100% duty cyc
 ### Analogue RSSI 0-3.3 volts
 The high-frequency signal above can be filtered to produce an analogue signal. On DTF UHF 4-channel receivers V2 and newer, the filter is on-board and can be enabled by soldering a jumper as seen in the Hardware Guide. An external filter can be made with a capacitor and resistor.
 
-![Analogue RSSI filter circuit](http://openlrsng.github.io/images/AnalogueRSSIfilter.jpg)
+![Analogue RSSI filter circuit](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/AnalogueRSSIfilter.jpg)
 ### LBEEP Audio Beep mode
 This will output a beep on a lost radio packet that continues until a valid packet is received. This output can be connected directly to the audio input of a video transmitter. Thus, instant audio feedback of the radio link quality is enabled.
 [Using LBEEP (link loss beep over FPV audio)](wiki/Using-the-LBEEP-feature)
