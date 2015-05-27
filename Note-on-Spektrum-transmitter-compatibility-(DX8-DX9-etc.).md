@@ -6,5 +6,5 @@ That said we are workking on resolving the issues with the affected transmitter 
 
 The schematic below has been tested on DX8 and DX9 and works. Please let us know if it works for you too!
 
-![spektrum ppm schematic](https://raw.github.com/openLRSng/openlrsng.github.com/master/images/spekdx8.png)
+![spektrum ppm schematic](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/spekdx8.png)
 
