@@ -48,7 +48,7 @@
 |-
 |Brotronics 4ch remix || 5 || 100mW || 490MHz || tbd || yes || - || 31x17x8 5g || http://www.hobbiesfly.com/transmitter-receiver/brotronics-4ch-remix-long-range-receiver.html
 |-
-|Brotronics subMicroRX || 5 || 100mW || 490MHz || 4 || yes || - || 17x16x6 2g || to be anounced
+|Brotronics subMicroRX || 5 || 100mW || 490MHz || 4 || yes || - || 17x16x6 2g || http://www.hobbiesfly.com/transmitter-receiver/brotronics-submicrolrs.html
 |-
 |OrangeRX/Flytron TX 100mW/1W|| 2 || 1-100mW / 400mW || - || 7 || ? || - || tbd. || https://www.hobbyking.com/hobbyking/store/__40031__OrangeRX_Open_LRS_433MHz_Transmitter_1W_compatible_with_Futaba_radio_.html
 |}
