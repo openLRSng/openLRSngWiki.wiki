@@ -19,10 +19,12 @@ When SBUS, Spektrum or SUMD is assigned as a pin output, the serial port (RX pin
 In this mode data inputted on the serial port on TX is outputted on RX and vice versa. It should be noted that the amount of data passed thru is limited by the radiolink, if the radiolink capacity is exceeded data will be silently dropped. Approximate speed that data can be passed thru can be caluculated from refresh rate as it is possible to pass 8 bytes of data in each telemetry packet from RX to TX, TX->RX rate is half of that since every other packet is used by servo values.
 
 ## Smartport
-This mode is compatible with FrSky Taranis, currently it only supports RSSI and two analog sensors from RX. It should be noted that FrSky uses inverted serial levels and thus a invertter is needed between openLRSng module and Taranis.
+This mode is compatible with FrSky Taranis, currently it only supports RSSI and two analog sensors from RX (setup 2 ports as analog, and those 2 analog values will be passed to the Taranis).  
+It should be noted that FrSky uses inverted serial levels and thus a inverter may be needed between openLRSng module and Taranis (not true with "DTF UHF 1-watt Deluxe TX JR Module" which is already inverted by default, and just works).   Kha also says at http://www.rcgroups.com/forums/showpost.php?p=33375743&postcount=1732 that "Smartport is not that complete for now" (2015/12). Try the FrSky protocol instead if you don't need Smartport.
 
 ## FrSky
-In this mode openLRSng emulates the behaviour of FrSky two way system (DxR-x). It should be noted that FrSky uses inverted serial levels and thus invertters may be needed to convert the serial signal.
+In this mode openLRSng emulates the behaviour of FrSky two way system (DxR-x). It should be noted that FrSky uses inverted serial levels and thus inverters may be needed to convert the serial signal (again "DTF UHF 1-watt Deluxe TX JR Module" is already inverted by default, and just works).  
+Frsky supports serial telemetry passthrough and external sensors (sensor hub), so it can pass more data than Smartport support
 
 ## Mavlink
 Development work on Mavlink telementry has been made availible in the [gitsly branch](https://github.com/openLRSng/openLRSng/tree/gitsly). The code is currently being reviewed for merger into the main branch.
