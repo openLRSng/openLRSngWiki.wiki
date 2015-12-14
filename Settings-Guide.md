@@ -18,6 +18,11 @@ Note that RX settings are done wirelessly. Your receiver does not need to be con
 
 3. The configurator should auto-connect to the receiver and open the settings page.
 
+Testing Warning
+---------------
+If you have servos plugged into your receiver and wonder why they aren't moving while you're setting things up with the configurator, this is normal: during configuration, RX signals are visible in the channel viewer on the transmitter, but the receiver doesn't pass them through to its output channels.  
+To test, you'll have to unplug USB from your transmitter, reboot it, and also reboot the receiver.
+
 Transmitter settings
 --------------------
 These settings are set on the transmitter and sent to the receiver during bind. You must rebind after changing any of these settings.
