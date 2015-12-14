@@ -1,10 +1,16 @@
-This page is incomplete (obviously)
+This page is incomplete. Please have a look at these pages for more details:
+* http://flyingforfun.weebly.com/open-lrs.html
+* https://hackpad.com/ep/pad/static/zpJZqq8H2Qq
+* http://diydrones.com/forum/topics/mavlink-ardupilot-opentx-extension
+* http://www.rcgroups.com/forums/showthread.php?t=1913501
+* If you care about mavlink on openlrs, you can also look at UltimateLRS (Orange only as of 2015/12): http://www.itluxembourg.lu/site/ https://vimeo.com/133086385 https://vimeo.com/137746307
 
 # Notes
 ## Asymmetric linkpower (1W TX vs 100mW RX)
 When 1W TX module is used with 100mW RXs the range for telemetry is limited by the 100mW power of the RX. As TX side has more power (5 - 10 times) there is fairly large window where control is not affected while telemetry is totally lost.
 
 ## Serial protocols using the same serial port
+**You cannot use SBUS, Spektrum or SUMD and use serial telemetry at the same time**:  
 When SBUS, Spektrum or SUMD is assigned as a pin output, the serial port (RX pinout) used for receiving telemetry data will be set to the baudrate of the serial protocol that is used. For Spektrum and SUMD this is 115200 baud and for SBUS this is 100000 baud. This effectively means that the FrSky D and Smartport telemetry data will not be received as the baud rate is different, 9600 and 57600 respectively.
 
 # Telemetry modes
