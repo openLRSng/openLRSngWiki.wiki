@@ -25,7 +25,8 @@ As of 2015/12, I didn't get A1 or A2 to show any value but 0.0V (but I get RSSI 
 
 ## FrSky
 In this mode openLRSng emulates the behaviour of FrSky two way system (DxR-x). It should be noted that FrSky uses inverted serial levels and thus inverters may be needed to convert the serial signal (again "DTF UHF 1-watt Deluxe TX JR Module" is already inverted by default, and just works).  
-Frsky supports serial telemetry passthrough and external sensors (sensor hub), so it can pass more data than Smartport support
+Frsky supports serial telemetry passthrough and external sensors (sensor hub), so it can pass more data than Smartport support  
+To learn the basics on Frsky D telemetry, see: https://www.youtube.com/watch?v=mkHSORoEcAM
 
 ## Mavlink
 Development work on Mavlink telementry has been made availible in the [gitsly branch](https://github.com/openLRSng/openLRSng/tree/gitsly). The code is currently being reviewed for merger into the main branch.
