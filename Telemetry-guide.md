@@ -19,8 +19,9 @@ When SBUS, Spektrum or SUMD is assigned as a pin output, the serial port (RX pin
 In this mode data inputted on the serial port on TX is outputted on RX and vice versa. It should be noted that the amount of data passed thru is limited by the radiolink, if the radiolink capacity is exceeded data will be silently dropped. Approximate speed that data can be passed thru can be caluculated from refresh rate as it is possible to pass 8 bytes of data in each telemetry packet from RX to TX, TX->RX rate is half of that since every other packet is used by servo values.
 
 ## Smartport
-This mode is compatible with FrSky Taranis, currently it only supports RSSI and two analog sensors from RX (setup 2 ports as analog, and those 2 analog values will be passed to the Taranis).  
-It should be noted that FrSky uses inverted serial levels and thus a inverter may be needed between openLRSng module and Taranis (not true with "DTF UHF 1-watt Deluxe TX JR Module" which is already inverted by default, and just works).   Kha also says at http://www.rcgroups.com/forums/showpost.php?p=33375743&postcount=1732 that "Smartport is not that complete for now" (2015/12). Try the FrSky protocol instead if you don't need Smartport.
+This mode is compatible with FrSky Taranis, currently it only supports RSSI and two analog sensors from RX (setup one port as SDA, one as SCL and they will be your 2 analog values you can input on the line wire. Be careful not to exceed 3.3V (FIXME: or is it 5V?)).  
+It should be noted that FrSky uses inverted serial levels and thus a inverter may be needed between openLRSng module and Taranis (not true with "DTF UHF 1-watt Deluxe TX JR Module" which is already inverted by default, and just works).   Kha also says at http://www.rcgroups.com/forums/showpost.php?p=33375743&postcount=1732 that "Smartport is not that complete for now" (2015/12). Try the FrSky protocol instead if you don't need Smartport.  
+As of 2015/12, I didn't get A1 or A2 to show any value but 0.0V (but I get RSSI via telemetry) -- merlin
 
 ## FrSky
 In this mode openLRSng emulates the behaviour of FrSky two way system (DxR-x). It should be noted that FrSky uses inverted serial levels and thus inverters may be needed to convert the serial signal (again "DTF UHF 1-watt Deluxe TX JR Module" is already inverted by default, and just works).  
