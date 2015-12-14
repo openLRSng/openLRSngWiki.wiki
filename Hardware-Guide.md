@@ -8,6 +8,7 @@ The following hardware is compatible with openLRSng:
 * DTFUHF 4ch RX
 * DTFUHF DeluxeTX
 
+(list incomplete, see [Table of supported hardware](supported-hardware---feature-table)).  
 All TX/RXs above are compatible with each other as well.
 
 Note that some RXs can also be used as TXs with some additional hardware setup.
