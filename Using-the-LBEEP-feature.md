@@ -10,6 +10,7 @@ Circuit:
 
 ## connection alternative 2 - mixing to existing audio
 The lbeep output can be connected using pair of diodes to allow normal audio to pass thru unaffected while the beep will 'take over' when needed.
+(if you wonder, the circuit blocks DC current from crossing, and remove 0.7V from voltage crossing the diodes, preventing line level (1V) sound from leaking much into the openlrsng module, while the openlrsng module can send a higher voltage and have that flow to the line level audio connection)
 
 Circuit:
 
