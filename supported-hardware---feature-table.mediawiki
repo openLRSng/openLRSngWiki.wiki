@@ -40,7 +40,7 @@
 |-
 |Hawkeye/DTFUHF 1W RX || 5 || ~800mW || 490MHz || 8 || yes || yes || 57x28x8mm 15g || http://www.hobbiesfly.com/transmitter-receiver/dtf-uhf-1watt-long-range-receiver.html
 |-
-|Brotronics PowerTowerRX || 7 || 100mW || 490MHz || tbd || yes || yes || tbd || http://www.multirotorsuperstore.com/radio/radio-receivers/brotronics-powertowerrx-for-openlrsng.html
+|Brotronics PowerTowerRX || 7 || 100mW || 490MHz || 7 || yes || yes || 53x29x13mm || http://www.multirotorsuperstore.com/radio/radio-receivers/brotronics-powertowerrx-for-openlrsng.html
 |-
 |OpenLRSng MicroRX || 8 || 100mW || 490MHz || 5 || yes || - || 22x22x8mm 5g
 |-
