@@ -26,7 +26,9 @@ Well, actually it still won't work because after most setting changes on the tra
 
 Transmitter settings
 --------------------
-These settings are set on the transmitter and sent to the receiver during bind. You must rebind after changing any of these settings.
+These settings are set on the transmitter and sent to the receiver during bind. **You must rebind the receiver after changing any of these settings.**
+
+![Sample TX Config Screen](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/TX_screen.jpg)
 <dl>
 <dt>RFM Type</dt>
 <dd>Select the frequency of the RF module on your device. Most units are 433.</dd>
@@ -61,7 +63,10 @@ These settings are set on the transmitter and sent to the receiver during bind. 
 
 Receiver Settings
 -----------------
-These settings are set on each individual RX and stored in the RX's memory. The RX will keep these settings until they are changed or erased during a software update.
+![Hawkeye RX Config Screen](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/RX_screen_hawkeye.jpg)
+![Brotronics Diversity RX Config Screen](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/RX_screen_broversity.jpg)
+
+Receiver settings are set on each individual RX and stored in the RX's memory. The RX will keep these settings until they are changed or erased during a software update.
 
 PPM output is available on one pin. It can be enabled by setting the correct port to output PPM. High-frequency RSSI / LBEEP is also available on one pin and is enabled the same way. See the [Hardware Guide](Hardware-Guide) to find the correct port for your receiver.
 
