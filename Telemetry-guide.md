@@ -11,7 +11,8 @@ When 1W TX module is used with 100mW RXs the range for telemetry is limited by t
 
 ## Serial protocols using the same serial port
 **You cannot use SBUS, Spektrum or SUMD and use serial telemetry at the same time**:  
-When SBUS, Spektrum or SUMD is assigned as a pin output, the serial port (RX pinout) used for receiving telemetry data will be set to the baudrate of the serial protocol that is used. For Spektrum and SUMD this is 115200 baud and for SBUS this is 100000 baud. This effectively means that the FrSky D and Smartport telemetry data will not be received as the baud rate is different, 9600 and 57600 respectively.
+When SBUS, Spektrum or SUMD is assigned as a pin output, the serial port (RX pinout) used for receiving telemetry data will be set to the baudrate of the serial protocol that is used. For Spektrum and SUMD this is 115200 baud and for SBUS this is 100000 baud. 
+This effectively means that the FrSky D and Smartport with a baud rate of 9600 and 57600 respectively will affect serial passthrough (but basic telemetry for RSSI and passing on analog A1/A2 will work with both FrSky D and Smartport).
 
 # Telemetry modes
 
