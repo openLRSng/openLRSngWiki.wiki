@@ -67,15 +67,22 @@ PPM output is available on one pin. It can be enabled by setting the correct por
 
 <dl>
 <dt>Minimum PPM sync time</dt>
-<dd>The minimum time between PPM frames on the PPM output. The default value works fine for many systems but fickle systems such as Ardupilot require a longer sync time.</dd>
+<dd>The minimum time between PPM frames on the PPM output. The default value works fine for many systems but fickle systems such as Ardupilot require a longer sync time (ardupilot 3.1 and better works ok with 3000, some older versions apparently want 4200).</dd>
 <dt>Inject RSSI on servo channel</dt>
-<dd>The RSSI signal is turned into an output that can drive a servo and injected into the PPM stream, replacing the RC channel of your choice. This channel can then be mapped to an output port.</dd>
+<dd>The RSSI signal is turned into an output that can drive a servo and injected into the PPM stream, replacing the RC channel of your choice. If you are connected to your flight controller via PPM/SBUS/SUMD/etc, you can reuse the existing cable to send RSSI instead of using a different output port on the RX and a 2nd cable, to send RSSI. Ardupilot 3.4 and better support RSSI over PWM (but if you connect via PPM, be careful that AP 3.4 does not currently see any channels past 12)</dd>
 <dt>Always bind on startup</dt>
 <dd>By default, the receiver always listens for a bind message for a moment when power is applied. If this feature is disabled, you must jumper ports 1 and 2 to force the RX into bind mode on startup.</dd>
 <dt>Limit PPM out to 8 channels</dt>
 <dd>Some devices that accept PPM are also picky about the number of PPM channels that are in a PPM frame. This option is used to only output the first 8 channels in the PPM stream regardless of the number of channels sent to the receiver.<dd>
 <dt>Enable slave mode</dt>
 <dd>This option is for a future multi-RX diversity mode. Don't use it for now.</dd>
+<dt>Enable slave mode</dt>
+<dd>This option is for a future multi-RX diversity mode. Don't use it for now.</dd>
+<dt>Immediate output</dt>
+<dd>start outputting ppm/pwm using failsafe values befoero it gets first packet from tx. Unless you know you need this, this is probably not what you want (especially if it gives you partial motor power)</dd>
+<dt>static beacon</dt>
+<dd>By default, the 5 tone beacon that is sent after you lose signal has decreasing power output (useful to know that as you get closer, you start hearing more of the 5 tones). This setting disables that. Unless you know why you ned this, you probably don't want to enable it</dd>
+
 <dt>Failsafe delay</dt>
 <dd>The amount of time after the last packet is received before the receiver will load failsafe values. This can be used to “fly through failsafes” and can be adjusted to your liking. This value is in 1/10ths of a second.</dd>
 <dt>Stop PWM on failsafe</dt>
@@ -90,8 +97,6 @@ PPM output is available on one pin. It can be enabled by setting the correct por
 <dd>The amount of time after failsafe has been enabled before the beacon starts.</dd>
 <dt>Channel Output</dt>
 <dd>Set the outputs for each port in this menu.</dd>
-<dt>Bind code</dt>
-<dd>The randomly-generated ID of your transmitter. If this reads DEADFEED, you need to randomize the information on your transmitter. Valid characters are hexadecimal (0-9, A-F)</dd>
 </dl>
 
 RSSI modes
