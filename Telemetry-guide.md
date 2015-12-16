@@ -50,7 +50,7 @@ Transistor can be virtually any small signal NPN, e.g. BC547, 2n2222
 # Modification instructions and adapters
 ## HawkEye deluxeTX Taranis adapter circuit (adapter wire)
 ![dTX to Taranis adapter cable schematic](https://github.com/openLRSng/openLRSngWiki/raw/master/images/dtx_taranis_adapter.png)
-## [Modifying DTF UHF deluxe TX for Taranis](https://www.dropbox.com/s/zl753t5qce8xgt9/DTFUHF_dTX_for_Taranis.pdf)
+## [Modifying DTF UHF deluxe TX for Taranis](https://www.dropbox.com/s/zl753t5qce8xgt9/DTFUHF_dTX_for_Taranis.pdf) (note, this is for the standalone TX, not the JR TX module which does not need to be modified)
 ## [Modifying OrangeRX UHF TX for Taranis](https://www.dropbox.com/s/aw3g0rder8kgcqp/OrangeRX_UHF_TX_Taranis.pdf)
 ## [Modifying OrangeRX UHF 1W TX for Taranis](http://www.rcgroups.com/forums/showpost.php?p=26953006&postcount=2802)
 ## [Modifying HawkEye 1W for Taranis](https://www.dropbox.com/s/n7oi1bhu5ek2ndv/HawkEye_for_Taranis.pdf)
