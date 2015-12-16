@@ -1,5 +1,8 @@
 ## Description
-LBEEP allows implementing link quality 'beeper' with no extra hardware by utilizing the audio channel of the FPV video link.
+LBEEP allows implementing link quality 'beeper' with no extra hardware by utilizing the audio channel of the FPV video link.  
+Note that there are 2 output options on your module
+* packet loss beeper / LBEEP: gives you a beep on packet loss as an early warning
+* link loss indicator: lets you know when your link has been entirely lost
 
 ## Connection alternative 1 - no other audio
 In this mode the audio is silent and beeps will be emitted when packets are lost.
