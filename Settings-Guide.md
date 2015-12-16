@@ -69,7 +69,7 @@ PPM output is available on one pin. It can be enabled by setting the correct por
 <dt>Minimum PPM sync time</dt>
 <dd>The minimum time between PPM frames on the PPM output. The default value works fine for many systems but fickle systems such as Ardupilot require a longer sync time (ardupilot 3.1 and better works ok with 3000, some older versions apparently want 4200).</dd>
 <dt>Inject RSSI on servo channel</dt>
-<dd>The RSSI signal is turned into an output that can drive a servo and injected into the PPM stream, replacing the RC channel of your choice. If you are connected to your flight controller via PPM/SBUS/SUMD/etc, you can reuse the existing cable to send RSSI instead of using a different output port on the RX and a 2nd cable, to send RSSI. Ardupilot 3.4 and better support RSSI over PWM (but if you connect via PPM, be careful that AP 3.4 does not currently see any channels past 12)</dd>
+<dd>The RSSI signal is turned into an output that can drive a servo and injected into the PPM stream, replacing the RC channel of your choice. If you are connected to your flight controller via PPM/SBUS/SUMD/etc, you can reuse the existing cable to send RSSI instead of using a different output port on the RX and a 2nd cable, to send RSSI. Ardupilot 3.4 and better support RSSI over PWM (but if you connect via PPM, be careful that AP 3.4 does not currently see any channels past 12). See RSSI at the bottom of this page for more details on the 3 kinds of PWM RSSI.</dd>
 <dt>Always bind on startup</dt>
 <dd>By default, the receiver always listens for a bind message for a moment when power is applied. If this feature is disabled, you must jumper ports 1 and 2 to force the RX into bind mode on startup.</dd>
 <dt>Limit PPM out to 8 channels</dt>
@@ -147,3 +147,8 @@ This will output a beep on a lost radio packet that continues until a valid pack
 
 #### RSSI Injection
 A RC servo channel can be replaced with RSSI information, and set to an output port to drive a servo or OSD with 50Hz servo-pwm. Note that this injection will replace that servo channel, or you can map this to an additional RC channel not used by your servos and not overwrite a PPM channel you are using. RSSI as a PWM channel is supported by Ardupilot 3.4 and above, but it does not seem to support reading any channels past 12 when you use PPM output, so don't use channels past 12 unless you're using SUMD.
+You can select 3 kinds of RSSI injection:
+* RSSI: normal RSSI
+* QUal: link quality, success rate of last 15 packets
+* Comp: mix of rssi+qual
+And you can indeed inject Qual on one pin, and RSSI on the next one if you care about trying both, or simply use Comp  to get both together as one value.
