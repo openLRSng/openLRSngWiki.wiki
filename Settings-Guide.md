@@ -136,15 +136,14 @@ Here's the list:
 
 RSSI modes
 ----------
-There are four different RSSI modes available in openLRSng. That's a lot!
-### High-frequency RSSI pulse
-An 8kHz PWM signal is available on one pin. It is varied between 0-100% duty cycle to indicate RSSI.
-### Analogue RSSI 0-3.3 volts
-The high-frequency signal above can be filtered to produce an analogue signal. On DTF UHF 4-channel receivers V2 and newer, the filter is on-board and can be enabled by soldering a jumper as seen in the Hardware Guide. An external filter can be made with a capacitor and resistor.
-
+There are 3 different RSSI modes available in openLRSng:
+#### Digital or Analogue RSSI 0-3.3 volts
+Some modules only output digital RSSI, so the high-frequency signal should be filtered to produce an analogue signal which is expected by most OSDs/flight controllers. Some modules have an on board jumper you need to solder to output analog RSSI directly without need for an external filter (on DTF UHF 4-channel receivers V2 and newer, the filter is on-board and can be enabled by soldering a jumper as seen in the Hardware Guide). An external filter can be made with a capacitor and resistor.
 ![Analogue RSSI filter circuit](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/AnalogueRSSIfilter.jpg)
-### LBEEP Audio Beep mode
-This will output a beep on a lost radio packet that continues until a valid packet is received. This output can be connected directly to the audio input of a video transmitter. Thus, instant audio feedback of the radio link quality is enabled.
+
+#### LBEEP Audio Beep mode/packet lost beeper, or link loss beeper
+This will output a beep on a lost radio packet that continues until a valid packet is received. This output can be connected directly to the audio input of a video transmitter. Thus, instant audio feedback of the radio link quality is enabled. You can also use a link loss beeper output instead which will only turn on after link has been fully lost.
 [Using LBEEP (link loss beep over FPV audio)](wiki/Using-the-LBEEP-feature)
-### RSSI Injection
-A RC servo channel can be replaced with RSSI information, and set to an output port to drive a servo or OSD with 50Hz servo-pwm. Note that this injection will replace that servo channel, or you can map this to an additional RC channel when in 8- or 12-channel mode, so RSSI will be on channel 9 or 13 and not overwrite a PPM channel you are using.
+
+#### RSSI Injection
+A RC servo channel can be replaced with RSSI information, and set to an output port to drive a servo or OSD with 50Hz servo-pwm. Note that this injection will replace that servo channel, or you can map this to an additional RC channel not used by your servos and not overwrite a PPM channel you are using. RSSI as a PWM channel is supported by Ardupilot 3.4 and above, but it does not seem to support reading any channels past 12 when you use PPM output, so don't use channels past 12 unless you're using SUMD.
