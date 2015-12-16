@@ -99,6 +99,41 @@ PPM output is available on one pin. It can be enabled by setting the correct por
 <dd>Set the outputs for each port in this menu.</dd>
 </dl>
 
+Channel Output options
+----------------------
+### List of pin mapping options:
+As you'll likely see what's available on each pin depends on the pin and what RX hardware you have.
+Here are the available options:
+* 1-16: Unmodified analog signal from TX
+* S1-S16: send 0 or 3.3V depending on TX position (useful to activate a buzzer, LEDs, or other on/off devices)
+* SDA/SCL: experimental, currently only used for diversity with 2 modules.
+* Analog: selecting 2 ports as analog sends back their 0-3.3V value as analog channels that can be received by the TX
+* link loss indicator: turns on if link is totally lost (useful for a buzzer)
+* packet loss beeper: same thing but sends signal for each packet lost (early warning). Because this is shared with the pin that can do RSSI, you'll likely want RSSI if your OSD/flight controller supports it
+* RSSI: digital or analog RSSI output (see below). Not needed if you are using inject RSSI on servo channel.
+
+### Selecting protocol to output combined channels to your flight controller:  
+If you want to read about all these protocols, see: http://blog.oscarliang.net/pwm-ppm-sbus-dsm2-dsmx-sumd-difference/  
+PPM is the basic option. But if you want 16 channels on ardupilot or your flight controller doesn't support CPPM/PPMSum, you have more options, however they unfortunately take over the pin that does Serial TX and they also change the baud rate of the single UART in the module, which will affect the speed of the RX pin in the other direction. In other words, if you want to serial passthrough, you will want to stick with PPM.
+
+Here's the list:
+* CPPM/PPM/PPMSum on port 1, this works in most cases (up to 12 channels if you use ardupilot, see https://github.com/diydrones/ardupilot/issues/3337 ).  
+* SBUS: actually inverted SBUS because a normal UART cannot output real SBUS. If you are using ardupilot and want 16 channels, don't bother with inverted SBUS and try SUMD instead. But if you need SBUS, see this page to make an inverter: http://www.rcgroups.com/forums/showthread.php?t=1459431&page=2 and https://groups.google.com/forum/#!msg/px4users/gUE6mPISvKA/aiaC6XwvJckJ
+* Spektrum: Spektrum satellite input. This plugs into a pixhawk sbus input, however you should only wire the Signal (1) and Ground (2) pins, and wire the red wire (5V) to a servo output on your pixhawk (the spektrum input Pin3 only gives 3.3V). Wiring of the spektrum plug on pixhawk is Signal/Gnd/3.3V (from left to right) with writing pointing up.
+* SUMD is a better protocol than Spektrum and supports 16 channels natively instead of 7+7 (14) in alternating frames for Spektrum. Ardupilot supports SUMD on the Spektrum port, so you should use this. Again, only wire Pin1 (signal), Pin2 (Ground) on the spektrum plug, and route the Vcc wire to a 5V output on the pixhawk (SBUS port, or servo output).
+
+### Example pin mapping for Hawkeye 6 Channel:  
+* 1: (C)PPM / PPMSum
+* 2: SDA/analog
+* 3: RSSI / packet loss beeper
+* 4: SCL/analog
+* 5: analog
+* 6: Analog / link loss indicator
+* 7: RXD
+* 8: TXD / Spektrum / Inverted SBUS / SUMD
+
+
+
 RSSI modes
 ----------
 There are four different RSSI modes available in openLRSng. That's a lot!
