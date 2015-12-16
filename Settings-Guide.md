@@ -31,26 +31,32 @@ These settings are set on the transmitter and sent to the receiver during bind. 
 <dt>RFM Type</dt>
 <dd>Select the frequency of the RF module on your device. Most units are 433.</dd>
 <dt>Operating frequency</dt>
-<dd>The lowest frequency of the frequency range you are transmitting.</dd>
+<dd>The lowest frequency of the frequency range you are transmitting (antennas let you veer away from 433Mhz, but the farther you go, the more you'll be losing range in an exponential fashion).</dd>
 <dt>RF Power</dt>
 <dd>The output power setting of the transmitter. 0 is the lowest and 7 is the highest. The receiver will use the same power setting if telemetry is enabled. 1W hardware should not be set to a value lower than 5. Power output does not change linearly with this setting.</dd>
 <dt>Channel spacing</dt>
-<dd>The amount of frequency between each channel.</dd>
+<dd>The amount of frequency between each channel. This can be used to get a list of channels between Min and Max desired frequency</dd>
 <dt>Serial baudrate</dt>
 <dd>The connection speed of the serial link if you are using the transparent serial link. This is only the connection speed, which will depend on the devices that you are connecting to. The rate that data can be sent will probably be much lower.</dd>
 <dt>Data rate</dt>
 <dd>The rate that data is sent between the transmitter and receiver. Lower numbers mean slightly improved range at the cost of servo refresh rate.</dd>
 <dt>Enable telemetry</dt>
-<dd>Enable the telemetry link from the receiver. The transmitter will beep if the receiver experiences packet loss. Also, the transparent serial bridge will be available. The FrSky option will enable FrSky telemetry output on the transmitter for connection to OpenTX or FLD-02.</dd>
-
-<dt>Bind code</dt>
-<dd>The randomly-generated ID of your transmitter. If this reads DEADFEED, you need to randomize the information on your transmitter. Valid characters are hexadecimal (0-9, A-F)</dd>
+<dd>Enable the telemetry link from the receiver. The transmitter will beep if the receiver experiences packet loss. Also, the transparent serial bridge will be available. The FrSky option will enable FrSky telemetry output on the transmitter for connection to OpenTX or FLD-02. The Smartport option only supports telemetry and 2 analog back channels, it works but FrSky is preferable.</dd>
 <dt>RC output configuration (channels)</dt>
 <dd>Select the number of channels that will be sent to the receiver. This is also the number of channels that will appear on the receiver’s PPM output. Additional channels sent to the transmitter will be ignored. Example: if the transmitter is set to 8 channels, and you controller is set to 12 channels, only the first 8 channels will be sent to the receiver. The “Switch” channels are channels with very low resolution - only 4 positions; however they take 1/5th of the time to transmit, increasing the number of useful channels for a certain refresh rate.</dd>
+<dt>Enable Diversity</dt>
+<dd>This sends a longer pre-amble and is required if you use a module like the Brotronics Diversity RX</dd>
+
 <dt>Number of hop channels</dt>
-<dd>This will allow you to set the number of hopping channels.</dd>
+<dd>This will allow you to set the number of hopping channels. While it's tempting to use 24 for better protection from interference, too many channels mean that it takes longer to re-acquire a lost signal and/or bind. 8 is a good number to start with</dd>
 <dt>Maximum desired frequency</dt>
-<dd>Set the maximum frequency you want to transmit on. All the hopping channels will be placed below this frequency.</dd>
+<dd>Set the maximum frequency you want to transmit on. All the hopping channels will be placed below this frequency. Keep in mind again that the farther you get from 433Mhz, the less effective the antennas will become (going 10MHz on either side is ok though)</dd>
+<dt>Mute Buzzer</dt>
+<dd>As you fly farther away with a 1W TX and a 100mW RX, you will lose your telemetry back channel and the constant beeps from your TX module will become very annoying. This is where you turn them off :)</dd>
+<dt>Alternating Power</dt>
+<dd>Sends every Nth packet with power power. This is meant to trigger LBEEPs and warn you that you're pushing your range. If you have a proper RSSI connection back to your OSD, you're unlikely to benefit from this though</dd>
+<dt>Power Boost by Switch</dt>
+<dd>If you set your RF power to 5 instead of 7, allows the switch to switch to 7 (full power). Unless you know why this is useful to you (like mostly flying short range and wanting to be a good RF citizen), you're likely better off keeping your TX power at 7 and not bother with boost by switch</dd>
 </dl>
 
 Receiver Settings
@@ -84,6 +90,8 @@ PPM output is available on one pin. It can be enabled by setting the correct por
 <dd>The amount of time after failsafe has been enabled before the beacon starts.</dd>
 <dt>Channel Output</dt>
 <dd>Set the outputs for each port in this menu.</dd>
+<dt>Bind code</dt>
+<dd>The randomly-generated ID of your transmitter. If this reads DEADFEED, you need to randomize the information on your transmitter. Valid characters are hexadecimal (0-9, A-F)</dd>
 </dl>
 
 RSSI modes
