@@ -38,6 +38,8 @@ Transmitter profiles
 --------------------
 The TX module has four separate 'slots' for settings which are completely isolated from each other and thus can have completely different setups. The profile can be swapped without any extra tools by keeping the 'bind' button down during TX startup more than ~10s. This can be used to have a profile with telemetry and another one without telemetry or to create a range testing mode with lower TX power.
 
+FIXME(?): Apparently the mode switch button on the Hawkeye JR module can be used to switch profiles too.
+
 LED information
 ---------------
 <dl>
