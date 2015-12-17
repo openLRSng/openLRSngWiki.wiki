@@ -57,7 +57,7 @@ These settings are set on the transmitter and sent to the receiver during bind. 
 <dt>Mute Buzzer</dt>
 <dd>As you fly farther away with a 1W TX and a 100mW RX, you will lose your telemetry back channel and the constant beeps from your TX module will become very annoying. This is where you turn them off :)</dd>
 <dt>Alternating Power</dt>
-<dd>Sends every Nth packet with power power. This is meant to trigger LBEEPs and warn you that you're pushing your range. If you have a proper RSSI connection back to your OSD, you're unlikely to benefit from this though</dd>
+<dd>Sends every Nth packet with lower power. This is meant to trigger LBEEPs and warn you that you're pushing your range. If you have a proper RSSI connection back to your OSD, you're unlikely to benefit from this though</dd>
 <dt>Power Boost by Switch</dt>
 <dd>If you set your RF power to 5 instead of 7, allows the switch to switch to 7 (full power). Unless you know why this is useful to you (like mostly flying short range and wanting to be a good RF citizen), you're likely better off keeping your TX power at 7 and not bother with boost by switch</dd>
 </dl>
