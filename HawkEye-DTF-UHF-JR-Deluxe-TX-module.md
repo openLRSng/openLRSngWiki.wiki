@@ -6,6 +6,10 @@ It is possible to have PPM setup on your TX unit and output a serial format (SBU
 
 **Works out of the box for Taranis X9D**: I ordered this module in 2015/07, and all the jumpers were set so that it just worked with a Taranis (including RSSI telemetry). So there was no need to open it or adjust any jumpers -- merlin
 
+# Interference with Taranis Electronics
+Be advised that sending 800mW through some antennas like a dipole or a moxon, **will send enough RF back to your transmitter to confuse some analog channels. As a result, you will see S1, S2, and S3 values jump inexplicably**.
+You can try covering your Taranis with aluminum foil shielding, or use a small antenna extension to move the antenna farther away from your Taranis.
+
 # Internal jumper settings
 ![JRDTX](https://raw.githubusercontent.com/openLRSng/openLRSngWiki/master/images/Hawkeye_JRDTX.jpg)
 ## Invert TX:ON|OFF (Default ON)
