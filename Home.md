@@ -1,3 +1,4 @@
+**This list is incomplete, please see the pages tab on the right for a full list**
 * [General Hardware Information](wiki/Hardware-Guide)
 
 * [Basic functions - binding, failsafe, etc.](wiki/Basic-functions-guide)
@@ -31,3 +32,9 @@ Always attach an antenna.
 Never power on any receiver or transmitter for any reason without a suitable antenna attached. This includes
 when you are connecting it to a computer for software updates. All receivers are also capable of transmitting.
 
+Support
+-------
+Please read all the documentation on this wiki first, and search these threads too. You can post there if you come out empty handed:
+* [[OpenLRS - new firmware fork: openLRSng (rcgroups)|http://www.rcgroups.com/forums/showthread.php?t=1782034]]
+* [[DTF UHF long range receivers & transmitters, using openlrsNG (rcgroups)|http://www.rcgroups.com/forums/showthread.php?t=1911051]]
+* [[OpenLRSng TX/RX from HawkEye (fpvlab)|http://fpvlab.com/forums/showthread.php?22633-OpenLRSng-TX-RX-from-HawkEye]]
