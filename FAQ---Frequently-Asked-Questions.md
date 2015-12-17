@@ -7,7 +7,7 @@
 The serial port can be used for telemetry or for inputting serial RC protocol such as SBUS/SpektrumSAT/SUMD.
 
 ### What is the use of the "I2C" port on the bottom of the Deluxe Tx ? and how is it used ?
-This is cuurently unused, however in future updates this can be used to connect two channel analog joystick (directly) or a I2C sensor for headtracking purposes.
+This is currently unused, however in future updates this can be used to connect two channel analog joystick (directly) or a I2C sensor for headtracking purposes.
 
 ### Where is the schematics of the hamkeye hardware ?
 The hawkeye schematics/board designs are not available via us, however the HawkEye deluxeTX is pretty much exactly same as the DTF-UHF deluxeTX https://github.com/DTFUHF/DTFUHF-1W-Deluxe
