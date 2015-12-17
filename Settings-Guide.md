@@ -22,7 +22,8 @@ Testing Warning
 ---------------
 If you have servos plugged into your receiver and wonder why they aren't moving while you're setting things up with the configurator, this is normal: during configuration, RX signals are visible in the channel viewer on the transmitter, but the receiver doesn't pass them through to its output channels.  
 To test, you'll have to unplug USB from your transmitter, reboot it, and also reboot the receiver.  
-Well, actually it still won't work because after most setting changes on the transmitter, you'll have to rebind the receiver (hold TX button, power transmitter on, release button, hear fast beep, power receiver on, fast beep stops, power both sides off and back on, and you're in business).
+Well, actually it still won't work because after most setting changes on the transmitter, you'll have to rebind the receiver (hold TX button, power transmitter on, release button, hear fast beep, power receiver on, fast beep stops, power both sides off and back on, and you're in business).  
+See the [[Basic-functions-guide]] page for details on how binding works.
 
 Transmitter settings
 --------------------
