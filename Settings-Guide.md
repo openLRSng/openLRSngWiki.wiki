@@ -159,9 +159,11 @@ This will output a beep on a lost radio packet that continues until a valid pack
 [Using LBEEP (link loss beep over FPV audio)](wiki/Using-the-LBEEP-feature)
 
 #### RSSI Injection
-A RC servo channel can be replaced with RSSI information, and set to an output port to drive a servo or OSD with 50Hz servo-pwm. Note that this injection will replace that servo channel, or you can map this to an additional RC channel not used by your servos and not overwrite a PPM channel you are using. RSSI as a PWM channel is supported by Ardupilot 3.4 and above, but it does not seem to support reading any channels past 12 when you use PPM output, so don't use channels past 12 unless you're using SUMD.
-You can select 3 kinds of RSSI injection:
+A RC servo channel can be replaced with RSSI information, and set to an output port to drive a servo or OSD with 50Hz servo-pwm. Note that this injection will replace that servo channel, or you can map this to an additional RC channel not used by your servos and not overwrite a PPM channel you are using. RSSI as a PWM channel is supported by Ardupilot 3.4 and above, but it does not seem to support reading any channels past 12 when you use PPM output, so don't use channels past 12 unless you're using SUMD or SBUS.
+
+You can select 4 kinds of RSSI injection:
 * RSSI: normal RSSI
-* QUal: link quality, success rate of last 15 packets
+* Qual: link quality, success rate of last 15 packets
 * Comp: mix of rssi+qual
-And you can indeed inject Qual on one pin, and RSSI on the next one if you care about trying both, or simply use Comp  to get both together as one value.
+* Qual on port X, and RSSI on port X+1
+Whether it makes sense to have Qual + RSSI (using 2 channels) or Comp (using one channel) is for you to find out :)
