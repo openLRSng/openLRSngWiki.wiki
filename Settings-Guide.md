@@ -167,3 +167,5 @@ You can select 4 kinds of RSSI injection:
 * Comp: mix of rssi+qual
 * Qual on port X, and RSSI on port X+1
 Whether it makes sense to have Qual + RSSI (using 2 channels) or Comp (using one channel) is for you to find out :)
+
+If you're curious, you can see the list of options available here: https://github.com/openLRSng/openLRSng-configurator/blob/master/tabs/rx_module.html
