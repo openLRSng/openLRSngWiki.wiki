@@ -37,16 +37,18 @@ These settings are set on the transmitter and sent to the receiver during bind. 
 <dd>The lowest frequency of the frequency range you are transmitting (antennas let you veer away from 433Mhz, but the farther you go, the more you'll be losing range in an exponential fashion).</dd>
 <dt>RF Power</dt>
 <dd>The output power setting of the transmitter. 0 is the lowest and 7 is the highest. The receiver will use the same power setting if telemetry is enabled. 1W hardware should not be set to a value lower than 5. Power output does not change linearly with this setting.
-    Setting  RFM22B(100mW)  RFM23BP(3.3V)  RFM23BP(5V)  RFM23BP(6V)
-                            Orange/Flytron Hawkeye/DTF  some DIY
-    0        1.3mW          N/A            N/A
-    1        1.6mW          N/A            N/A
-    2        3mW            N/A            N/A
-    3        6mW            N/A            N/A
-    4        13mW           N/A            N/A
-    5        25mW           350mW          500mW        630mW
-    6        50mW           450mW          650mW        800mW
-    7        100mW          600mW          800mW        1000mW
+<table>
+<tr><td>Setting</td><td>RFM22B(100mW)</td><td>RFM23BP(3.3V)</td><td>RFM23BP(5V)</td><td>RFM23BP(6V)</td></tr>
+<tr><td></td><td>100mW units</td><td>Orange/Flytron</td><td>Hawkeye/DTF</td><td>some DIY</td></tr>
+<tr><td>0</td><td>1.3mW</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>1</td><td>1.6mW</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>2</td><td>3mW</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>3</td><td>6mW</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>4</td><td>13mW</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
+<tr><td>5</td><td>25mW</td><td>350mW</td><td>500mW</td><td>630mW</td></tr>
+<tr><td>6</td><td>50mW</td><td>450mW</td><td>650mW</td><td>800mW</td></tr>
+<tr><td>7</td><td>100mW</td><td>600mW</td><td>800mW</td><td>1000mW</td></tr>
+</table>
 </dd>
 <dt>Channel spacing</dt>
 <dd>The amount of frequency between each channel. This can be used to get a list of channels between Min and Max desired frequency</dd>
