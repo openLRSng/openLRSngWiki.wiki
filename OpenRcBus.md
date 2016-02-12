@@ -41,6 +41,7 @@ RC data
 
 #### Serial telemetry (0x02)
 Serial telemetry of one of following formats, first byte gives subtype.
+
     Subtype values:
     0x00 - passthru (transparent data)
     0x10 - frsky 'D' telemetry
