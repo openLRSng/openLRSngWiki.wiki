@@ -21,6 +21,8 @@
 
 * [Note on Spektrum TX compatibility] (wiki/Note-on-Spektrum-transmitter-compatibility-(DX8-DX9-etc.))
 
+* [Building OpenLRSng] (wiki/Building-OpenLRSng)
+
 Important Warnings!!!
 ---------------------
 
