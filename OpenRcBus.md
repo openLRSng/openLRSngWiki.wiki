@@ -6,7 +6,7 @@ It will interleave RC control and telemetry inside a single serial link.
 
 ## Physical layer
 
-3v3 TTL level serial port at 115200 bauds (tbd.)
+3v3 TTL level serial port at 1M bauds (tbd.)
 
 Bidirectional link if needed, both directions use same frame types.
 
@@ -46,7 +46,13 @@ Serial telemetry of one of following formats, first byte gives subtype.
     0x00 - passthru (transparent data)
     0x10 - frsky 'D' telemetry
     0x11 - frsky 'smaprtport' telemetry
+    0x18 - HoTT
+    0x20 - mavlink
     ...
 
 ### CRC16
 CRC16 value over HEADER and DATA parts. Calculation details tbd.
+
+## WIP
+### mixer sync
+Special frame to inform when new RC data is expected, sent out a fixed time interval e.g. 10ms? before new RC data is needed.
