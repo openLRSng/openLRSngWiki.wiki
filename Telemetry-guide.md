@@ -31,7 +31,7 @@ To learn the basics on Frsky D telemetry, see: https://www.youtube.com/watch?v=m
 Selecting 2 output ports as ANALOG does send their value to A1 and A2 in the Frsky telemetry page (but this doesn't work on a Broversity RX module where SDA and SCL ought to be usable as analog input)
 
 ## Mavlink
-Development work on Mavlink telementry has been made availible in the [gitsly branch](https://github.com/openLRSng/openLRSng/tree/gitsly). The code is currently being reviewed for merger into the main branch.
+Development work on Mavlink telementry has been made availible in the [gitsly branch](https://github.com/openLRSng/openLRSng/tree/gitsly). Sadly since the openlrsng code now seems frozen in time (2017), it does not look like this branch will ever be merged, but hopefully it should work on its own.
 
 # Connections
 
