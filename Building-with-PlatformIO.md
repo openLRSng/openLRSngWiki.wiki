@@ -1,5 +1,3 @@
-# Building with PlatformIO using Visual Studio Code
-
 ## Installation
 
 ### Install Visual Studio Code
